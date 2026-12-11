@@ -1,0 +1,30 @@
+version: "1.0"
+decision_id: 2
+domain: backend
+title: "Live run: happy path"
+status: resolved
+summary: |
+  Two small backend tasks to exercise the loop end to end.
+spawned_tasks:
+  - key: stub-greeting
+    domain: backend
+    title: "Update the backend greeting (stub agent)"
+    allowed_paths:
+      - "backend/**"
+    checks:
+      - "sh backend/hello.sh"
+    criteria:
+      - "backend/hello.sh still prints a greeting"
+    merge: auto
+  - key: claude-goodbye
+    domain: backend
+    title: "Add a goodbye script (real agent)"
+    allowed_paths:
+      - "backend/**"
+    checks:
+      - "sh backend/goodbye.sh | grep -q goodbye"
+    criteria:
+      - "Add backend/goodbye.sh, a POSIX sh script that prints a one-line goodbye. Change nothing else."
+    depends_on:
+      - stub-greeting
+    merge: auto
