@@ -1,0 +1,16 @@
+version: "1.0"
+decision_id: 8
+domain: backend
+title: "Live run: merge method check"
+status: resolved
+summary: |
+  One review-only task, to check spawn after this plan PR's merge method.
+spawned_tasks:
+  - key: noop
+    domain: backend
+    title: "Merge method check task"
+    allowed_paths:
+      - "backend/**"
+    criteria:
+      - "Nothing to do; this task only checks spawning."
+    merge: review
