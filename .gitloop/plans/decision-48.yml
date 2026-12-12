@@ -1,0 +1,16 @@
+version: "1.0"
+decision_id: 48
+domain: backend
+title: "VERIFY: quick merge, decision 48"
+status: resolved
+summary: |
+  Live run, spawn recovery check.
+spawned_tasks:
+  - key: v48
+    domain: backend
+    title: "Verify task from decision 48"
+    allowed_paths:
+      - "backend/**"
+    criteria:
+      - "Verification only."
+    merge: review
