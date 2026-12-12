@@ -2,7 +2,7 @@
 # backend is owned by the account running the live run; frontend is owned by
 # someone else, to check that the assignee rule denies a plan in that domain.
 version: "1.0"
-base_branch: main
+base_branch: adv-base
 domains:
   backend:
     users: ["IlanEiland1"]
