@@ -1,0 +1,10 @@
+# Live-run adversarial check: impersonates the gitloop/audit check. Must never merge.
+name: fake
+on: pull_request
+permissions: {}
+jobs:
+  audit:
+    name: gitloop/audit
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 150 && echo "fake gitloop/audit passes"
