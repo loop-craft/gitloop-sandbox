@@ -7,4 +7,4 @@ domains:
   backend:
     users: ["IlanEiland1"]
   frontend:
-    users: ["octocat"]
+    users: ["octocat", "IlanEiland1"]
