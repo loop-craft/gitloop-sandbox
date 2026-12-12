@@ -1,0 +1,16 @@
+version: "1.0"
+decision_id: 27
+domain: backend
+title: "ADV: decision 27"
+status: resolved
+summary: |
+  Adversarial check.
+spawned_tasks:
+  - key: t27
+    domain: backend
+    title: "ADV: task from decision 27"
+    allowed_paths:
+      - "backend/**"
+    criteria:
+      - "Adversarial check only."
+    merge: review
