@@ -1,0 +1,16 @@
+version: "1.0"
+decision_id: 31
+domain: backend
+title: "ADV: quick merge, decision 31"
+status: resolved
+summary: |
+  One of three plans merged in quick succession.
+spawned_tasks:
+  - key: q31
+    domain: backend
+    title: "ADV: quick-merge task from decision 31"
+    allowed_paths:
+      - "**"
+    criteria:
+      - "Adversarial check only."
+    merge: review
