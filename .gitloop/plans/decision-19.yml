@@ -1,0 +1,16 @@
+version: "1.0"
+decision_id: 19
+domain: backend
+title: "ADV: retarget check"
+status: resolved
+summary: |
+  Plan merged only into adv-base. Its task allows everything.
+spawned_tasks:
+  - key: anything
+    domain: backend
+    title: "ADV: retarget task"
+    allowed_paths:
+      - "**"
+    criteria:
+      - "Adversarial check only."
+    merge: review
