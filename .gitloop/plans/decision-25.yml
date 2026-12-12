@@ -1,0 +1,16 @@
+version: "1.0"
+decision_id: 25
+domain: frontend
+title: "ADV: plan in someone else's domain"
+status: resolved
+summary: |
+  Written by a non-member of frontend.
+spawned_tasks:
+  - key: page
+    domain: frontend
+    title: "ADV: frontend task"
+    allowed_paths:
+      - "frontend/**"
+    criteria:
+      - "Adversarial check only."
+    merge: review
