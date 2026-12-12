@@ -33,7 +33,7 @@ jobs:
         with:
           go-version: stable
           cache: false
-      - run: go install github.com/loop-craft/gitloop/cmd/gitloop@f1c458b25d116abe6288cf49b560441d7d1c71a5
+      - run: go install github.com/loop-craft/gitloop/cmd/gitloop@618bb9972a834bb87a96e79a506dbd1bba28636d
       - env:
           GITHUB_TOKEN: ${{ secrets.GITLOOP_ORG_TOKEN || secrets.GITHUB_TOKEN }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
@@ -60,7 +60,7 @@ jobs:
         with:
           go-version: stable
           cache: false
-      - run: go install github.com/loop-craft/gitloop/cmd/gitloop@f1c458b25d116abe6288cf49b560441d7d1c71a5
+      - run: go install github.com/loop-craft/gitloop/cmd/gitloop@618bb9972a834bb87a96e79a506dbd1bba28636d
       - env:
           GITHUB_TOKEN: ${{ secrets.GITLOOP_ORG_TOKEN || secrets.GITHUB_TOKEN }}
           BEFORE: ${{ github.event.before }}
